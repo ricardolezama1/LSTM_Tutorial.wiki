@@ -13,3 +13,29 @@ Feature Matrix:
 | The dogs are sleeping on the sofa. | [Det, PluralNoun, Verb, GerundVerb, Prep, Det, Noun] | Pluralization: "dogs" and gerund form of "sleep" |
 | Cats like fish. | [PluralNoun, Verb, Noun] | Simplification: Removing a determiner ("the") |
 | Fish are liked by cats. | [PluralNoun, Verb, Verb, Prep, PluralNoun] | Passive
+
+
+
+
+Computing dot products on vectorized representations is just this:
+ \( \mathbf{u} \) and \( \mathbf{v} \):
+
+\[ \text{Dot Product} (\mathbf{u}, \mathbf{v}) = \sum_{i=1}^{n} u_i \cdot v_i \]
+
+Where \( u_i \) and \( v_i \) are the elements of vectors \( \mathbf{u} \) and \( \mathbf{v} \) respectively, and \( n \) is the length of the vectors.
+
+And here is a Python snippet to calculate the dot product of two vectors using NumPy:
+
+```python
+import numpy as np
+
+# Define two vectors
+u = np.array([2, 3, 4])
+v = np.array([1, 0, -1])
+
+# Calculate the dot product
+dot_product = np.dot(u, v)
+
+print("Dot Product of u and v:", dot_product)
+```
+In this Python snippet, the `np.dot()` function from NumPy is used to compute the dot product of the vectors `u` and `v`. The result will be printed out as the dot product of the two vectors.

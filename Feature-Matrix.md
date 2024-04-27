@@ -18,12 +18,17 @@ Feature Matrix:
 
 
 Computing dot products on vectorized representations is just this:
- \( \mathbf{u} \) and \( \mathbf{v} \):
+Here is the provided information rewritten in markdown format that is correctly represented and easy to render:
+
+```markdown
+Computing dot products on vectorized representations is just this:
 
 \[ \text{Dot Product} (\mathbf{u}, \mathbf{v}) = \sum_{i=1}^{n} u_i \cdot v_i \]
 
 Where \( u_i \) and \( v_i \) are the elements of vectors \( \mathbf{u} \) and \( \mathbf{v} \) respectively, and \( n \) is the length of the vectors.
+``` 
 
+You can easily copy and paste this markdown code into a markdown editor or renderer to display the formatted content correctly.
 And here is a Python snippet to calculate the dot product of two vectors using NumPy:
 
 ```python

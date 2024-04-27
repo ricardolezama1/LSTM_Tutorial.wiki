@@ -42,3 +42,19 @@ dot_product = np.dot(u, v)
 print("Dot Product of u and v:", dot_product)
 ```
 In this Python snippet, the `np.dot()` function from NumPy is used to compute the dot product of the vectors `u` and `v`. The result will be printed out as the dot product of the two vectors.
+
+Word-Word Matrix Representation:
+```
+0 1 0 1 
+1 0 1 0 
+0 1 0 1 
+1 0 1 0
+```
+
+Linguistic Representation:
+- Word "A" appears with word "B" and word "D"
+- Word "B" appears with word "A" and word "C"
+- Word "C" appears with word "B" and word "D"
+- Word "D" appears with word "A" and word "C" 
+
+In this representation, the matrix indicates which words tend to co-occur together based on the values in each cell.

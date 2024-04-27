@@ -4,7 +4,7 @@ Welcome to the LSTM_Tutorial wiki!
 Below is a feature matrix illustrating syntactic transformations in the context of linguistic features, akin to conventional linear algebra matrices:
 
 Feature Matrix:
-
+``` markdown
 | Sentence | Lexical Categories (Features) | Transformation |
 |----------|-------------------------------|-----------------|
 | The cat is on the mat. | [Det, Noun, Verb, Prep, Det, Noun] | Original Sentence |
@@ -13,13 +13,10 @@ Feature Matrix:
 | The dogs are sleeping on the sofa. | [Det, PluralNoun, Verb, GerundVerb, Prep, Det, Noun] | Pluralization: "dogs" and gerund form of "sleep" |
 | Cats like fish. | [PluralNoun, Verb, Noun] | Simplification: Removing a determiner ("the") |
 | Fish are liked by cats. | [PluralNoun, Verb, Verb, Prep, PluralNoun] | Passive
+```
 
 
-
-
-Computing dot products on vectorized representations is just this:
-Here is the provided information rewritten in markdown format that is correctly represented and easy to render:
-
+ 
 ```markdown
 Computing dot products on vectorized representations is just this:
 
